@@ -193,19 +193,7 @@ ccr code
 > ccr restart
 > ```
 
-### 4. UI 模式
-
-为了获得更直观的体验，您可以使用 UI 模式来管理您的配置：
-
-```shell
-ccr ui
-```
-
-这将打开一个基于 Web 的界面，您可以在其中轻松查看和编辑您的 `config.json` 文件。
-
-![UI](/blog/images/ui.png)
-
-### 5. Activate 命令（环境变量设置）
+### 4. Activate 命令（环境变量设置）
 
 `activate` 命令允许您在 shell 中全局设置环境变量，使您能够直接使用 `claude` 命令或将 Claude Code Router 与使用 Agent SDK 构建的应用程序集成。
 
@@ -412,7 +400,7 @@ module.exports = async function router(req, config) {
 ```
 
 ## Status Line (Beta)
-为了在运行时更好的查看claude-code-router的状态，claude-code-router在v1.0.40内置了一个statusline工具，你可以在UI中启用它，
+为了在运行时更好的查看claude-code-router的状态，claude-code-router在v1.0.40内置了一个statusline工具。
 ![statusline-config.png](/blog/images/statusline-config.png)
 
 效果如下：

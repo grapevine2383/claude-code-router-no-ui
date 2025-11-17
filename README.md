@@ -217,19 +217,7 @@ ccr code
 > ccr restart
 > ```
 
-### 4. UI Mode
-
-For a more intuitive experience, you can use the UI mode to manage your configuration:
-
-```shell
-ccr ui
-```
-
-This will open a web-based interface where you can easily view and edit your `config.json` file.
-
-![UI](/blog/images/ui.png)
-
-### 5. CLI Model Management
+### 4. CLI Model Management
 
 For users who prefer terminal-based workflows, you can use the interactive CLI model selector:
 
@@ -255,7 +243,7 @@ This command provides an interactive interface to:
 
 The CLI tool validates all inputs and provides helpful prompts to guide you through the configuration process, making it easy to manage complex setups without editing JSON files manually.
 
-### 6. Activate Command (Environment Variables Setup)
+### 5. Activate Command (Environment Variables Setup)
 
 The `activate` command allows you to set up environment variables globally in your shell, enabling you to use the `claude` command directly or integrate Claude Code Router with applications built using the Agent SDK.
 
@@ -464,7 +452,7 @@ Please help me analyze this code snippet for potential optimizations...
 ```
 
 ## Status Line (Beta)
-To better monitor the status of claude-code-router at runtime, version v1.0.40 includes a built-in statusline tool, which you can enable in the UI.
+To better monitor the status of claude-code-router at runtime, version v1.0.40 includes a built-in statusline tool.
 ![statusline-config.png](/blog/images/statusline-config.png)
 
 The effect is as follows:

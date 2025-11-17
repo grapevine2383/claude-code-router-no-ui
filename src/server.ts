@@ -2,7 +2,6 @@ import Server from "@musistudio/llms";
 import { readConfigFile, writeConfigFile, backupConfigFile } from "./utils";
 import { checkForUpdates, performUpdate } from "./utils";
 import { join } from "path";
-import fastifyStatic from "@fastify/static";
 import { readdirSync, statSync, readFileSync, writeFileSync, existsSync } from "fs";
 import { homedir } from "os";
 import {calculateTokenCount} from "./utils/router";
@@ -59,18 +58,6 @@ export const createServer = (config: any): Server => {
         stdio: "ignore",
       });
     }, 1000);
-  });
-
-  // Register static file serving with caching
-  server.app.register(fastifyStatic, {
-    root: join(__dirname, "..", "dist"),
-    prefix: "/ui/",
-    maxAge: "1h",
-  });
-
-  // Redirect /ui to /ui/ for proper static file serving
-  server.app.get("/ui", async (_, reply) => {
-    return reply.redirect("/ui/");
   });
 
   // 版本检查端点
